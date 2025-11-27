@@ -14,7 +14,11 @@ public class IFSYDatenabnk {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
+
+        system.out.println("Hello Datenbank!")
+        
         // TODO code application logic here
     }
     
 }
+
